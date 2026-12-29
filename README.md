@@ -64,3 +64,18 @@
         width=50%
         title="i forgot"
         alt="i forgot" >
+
+ <details> <summary><div align="center">$\color{#565656}{\textsf{click 4}}$  ꒰১ ໒꒱ pt $\color{#acacac}{\textsf{info}}$ </div></summary>
+
+ <div align="center"
+        
+    ⟢ dn c*h unless u ask
+    ⟢ i get up and walk around a lot
+    ⟢ dn copy / inspo i will put u on gh as humiliation lol
+    ⟢ if i don't want to int ill simply leave
+    ⟢ if i find out u hid me i will ask u why
+    ⟢ i really like devin wolf he's me lol xtra info ig
+    
+</div>
+
+</details>
