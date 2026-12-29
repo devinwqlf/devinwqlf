@@ -33,7 +33,7 @@
 <p align="center"
 
  
- [![Typing SVG](https://readme-typing-svg.demolab.com?font=Pacifico&duration=4000&pause=10&color=FFFFFF&width=435&lines=%E0%A3%AA+%CB%96+%E0%BB%92%EA%92%B1+diagnosed+w%2F+bpd+;%E0%A3%AA+%CB%96+%E0%BB%92%EA%92%B1++hvy+narcissistic+traits;%E0%A3%AA+%CB%96+%E0%BB%92%EA%92%B1+junkie)](https://git.io/typing-svg)
+ [![Typing SVG](https://readme-typing-svg.demolab.com?font=Pacifico&duration=3000&pause=10&color=FFFFFF&width=435&lines=%E0%A3%AA+%CB%96+%E0%BB%92%EA%92%B1+diagnosed+w%2F+bpd+;%E0%A3%AA+%CB%96+%E0%BB%92%EA%92%B1++hvy+narcissistic+traits;%E0%A3%AA+%CB%96+%E0%BB%92%EA%92%B1+junkie)](https://git.io/typing-svg)
   
   <details> <summary><div align="center">$\color{#B8B8B8}{\textsf{sx478}}$  ꒰১ ໒꒱ click 4 full typology</div></summary>
 
