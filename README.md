@@ -12,7 +12,7 @@
         src="https://files.catbox.moe/lvodfj.png" 
         width=40%
         title="i forgot"
-        alt="i forgot" >
+        alt="travdev" >
 
  <p align="center"
         
@@ -47,8 +47,8 @@
   <img
         src="https://files.catbox.moe/9cts93.png" 
         width=40%
-        title="i forgot"
-        alt="i forgot" >
+        title="rusdev"
+        alt="rusdev" >
 
 <p align="center"
  
