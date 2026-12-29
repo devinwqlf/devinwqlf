@@ -19,7 +19,7 @@
         alt="i forgot" >
       
   
-  <details> <summary><div align="center">sx478  ꒰১ ໒꒱ click 4 full typology</div></summary>
+  <details> <summary><div align="center">$\color{#E0E0E0}{\textsf{sx478}}$  ꒰১ ໒꒱ click 4 full typology</div></summary>
 
  <div align="center"
         
