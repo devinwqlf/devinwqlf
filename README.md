@@ -1,6 +1,14 @@
 <p align="center"
  
   <img
+        src="https://files.catbox.moe/f04jes.png" 
+        width=50%
+        title="i forgot"
+        alt="i forgot" >
+
+<p align="center"
+ 
+  <img
         src="https://files.catbox.moe/lvodfj.png" 
         width=40%
         title="i forgot"
@@ -38,5 +46,13 @@
   <img
         src="https://files.catbox.moe/9cts93.png" 
         width=40%
+        title="i forgot"
+        alt="i forgot" >
+
+<p align="center"
+ 
+  <img
+        src="https://files.catbox.moe/tskup1.png" 
+        width=50%
         title="i forgot"
         alt="i forgot" >
