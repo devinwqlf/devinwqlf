@@ -17,6 +17,9 @@
  <p align="center"
         
     ⟢ hiiee!!!! he/him only , '07 baby ! ^o^
+ <p align="center"
+
+ <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Pacifico&duration=4000&pause=10&color=A4A4A4&width=435&lines=%22+%E2%9F%A2+I+use+to+be+something+greater+%22;%22+%E2%9F%A2+than+the+puddle+in+your+hands+.+.+%22" alt="Typing SVG" /></a>
 
 <p align="center"
  
@@ -27,6 +30,10 @@
         alt="i forgot" >
 <p align="center"
  <a href="https://hits.sh/github.com/monstermagic/"><img alt="Hits" src="https://hits.sh/github.com/monstermagic.svg?label=%E0%BB%92%EA%92%B1%20junkies&color=FFFFFF&labelColor=858585"/></a>
+<p align="center"
+
+ 
+ [![Typing SVG](https://readme-typing-svg.demolab.com?font=Pacifico&duration=4000&pause=10&color=FFFFFF&width=435&lines=%E0%A3%AA+%CB%96+%E0%BB%92%EA%92%B1+diagnosed+w%2F+bpd+;%E0%A3%AA+%CB%96+%E0%BB%92%EA%92%B1++hvy+narcissistic+traits;%E0%A3%AA+%CB%96+%E0%BB%92%EA%92%B1+junkie)](https://git.io/typing-svg)
   
   <details> <summary><div align="center">$\color{#B8B8B8}{\textsf{sx478}}$  ꒰১ ໒꒱ click 4 full typology</div></summary>
 
