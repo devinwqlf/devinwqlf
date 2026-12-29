@@ -25,7 +25,9 @@
         width=27%
         title="i forgot"
         alt="i forgot" >
-      
+<p align="center"
+ 
+   <a href="https://hits.sh/github.com/poisonedritual/"><img alt="Hits" src="https://hits.sh/github.com/poisonedritual.svg?label=%E0%BB%92%EA%92%B1%20junkies&color=FFFFFF&labelColor=858585"/></a>
   
   <details> <summary><div align="center">$\color{#B8B8B8}{\textsf{sx478}}$  ꒰১ ໒꒱ click 4 full typology</div></summary>
 
